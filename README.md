@@ -32,7 +32,7 @@ Mantenha a confirmação de e-mail do Supabase conforme a política da operaçã
 
 ## Gerar e instalar o APK de teste
 
-O repositório inclui o workflow **Android APK** em GitHub Actions. Depois de enviar o projeto para o GitHub, abra **Actions → Android APK → Run workflow** (ou aguarde o workflow disparado por push), baixe o artefato `rota-inteligente-debug-apk` e instale `app-debug.apk` no Android. Autorize a instalação de apps da fonte usada para baixar o APK.
+O repositório inclui o workflow **Android APK** em GitHub Actions. O workflow gera um APK independente com o bundle JavaScript incluído; ele não precisa do Metro ou de um computador para abrir. Depois de enviar o projeto para o GitHub, abra **Actions → Android APK → Run workflow**, aguarde a execução ficar verde, baixe o artefato `rota-inteligente-beta-apk`, extraia `app-release.apk` e instale no Android. Autorize a instalação de apps da fonte usada para baixar o APK. A assinatura de teste é para beta, não para publicar na Play Store.
 
 Para desenvolver localmente, use Node.js compatível com Expo SDK 58 e execute:
 

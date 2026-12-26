@@ -5,11 +5,11 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.rotainteligente.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -18,6 +18,18 @@
       },
       "predictiveBackGestureEnabled": false
     },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "A localização é usada para registrar e compartilhar sua posição durante uma entrega ativa.",
+          "locationAlwaysAndWhenInUsePermission": "A localização em segundo plano é usada para compartilhar sua posição com o operador enquanto uma entrega estiver em rota.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      "expo-document-picker"
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }
